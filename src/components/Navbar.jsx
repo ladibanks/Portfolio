@@ -13,12 +13,12 @@ const Navbar = () => {
       <div>
         <ul className="flex icons text-xl">
           <li>
-            <a href="https://github.com/ladibanks1">
+            <a href="https://github.com/ladibanks">
               <FaGithub />
             </a>
           </li>
           <li>
-            <a href="https://www.frontendmentor.io/profile/ladibanks1" className="text-white">
+            <a href="https://www.frontendmentor.io/profile/ladibanks" className="text-white">
               <svg
                 fill="#ffffff" 
                 viewBox="0 0 24 24"
@@ -41,12 +41,12 @@ const Navbar = () => {
             </a>
           </li>
           <li>
-            <a href="https://linkedin.com/in/ladibanks1/">
+            <a href="https://linkedin.com/in/ladibanks">
               <FaLinkedin />
             </a>
           </li>
           <li>
-            <a href="https://twitter.com/ladibanks1/">
+            <a href="https://twitter.com/ladibanks_">
               <FaTwitter />
             </a>
           </li>
